@@ -618,7 +618,7 @@ body.mesa .busca .tecla,body.mesa .leitor-btn{display:none}.busca .tecla{height:
     <div id="inicioPainel"></div>
     <div id="inicioMinhas"></div>
   </div>
-  <div class="rodape"><span id="offlineTxt" class="offline-txt"></span>versão 0.76 · 10/12/2026</div>
+  <div class="rodape"><span id="offlineTxt" class="offline-txt"></span>versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1 VISTORIAS -->
@@ -629,26 +629,26 @@ body.mesa .busca .tecla,body.mesa .leitor-btn{display:none}.busca .tecla{height:
   <button class="btn" id="btnAbrirKmz" onclick="document.getElementById('arqKmz').click()">Abrir um KMZ</button>
   <div id="zonaKmz" onclick="document.getElementById('arqKmz').click()">Arraste para esta janela um KMZ do Conversor (Lineares) ou um Anexo 2 em Excel (Localizadas).<br>Ele sobe para a equipe na hora.</div>
   <button class="btn texto" id="btnExemplo" onclick="carregarExemplo()">Carregar o exemplo (CT Gamelinha 3) para treino</button>
-  <div class="rodape"><span id="espaco"></span>versão 0.76 · 10/12/2026</div>
+  <div class="rodape"><span id="espaco"></span>versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1b CARTEIRA DA EQUIPE -->
 <section class="tela" id="t-carteira">
   <div id="carteiraBox"></div>
   <aside id="carteiraLado" aria-label="Relatório da vistoria escolhida"></aside>
-  <div class="rodape">versão 0.76 · 10/12/2026</div>
+  <div class="rodape">versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1c EQUIPE (coordenador) -->
 <section class="tela" id="t-equipe">
   <div id="equipeBox"></div>
-  <div class="rodape">versão 0.76 · 10/12/2026</div>
+  <div class="rodape">versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1f OBSERVAÇÕES PARA O ESPECIALISTA (Localizadas) -->
 <section class="tela" id="t-obs">
   <div id="obsBox" style="display:flex;flex-direction:column;gap:10px"></div>
-  <div class="rodape">versão 0.76 · 10/12/2026</div>
+  <div class="rodape">versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1e BASES DE CONSULTA (mesa) -->
@@ -656,20 +656,20 @@ body.mesa .busca .tecla,body.mesa .leitor-btn{display:none}.busca .tecla{height:
   <div id="basesBox"></div>
   <aside id="basesLado" aria-label="Detalhe da consulta"></aside>
   <input type="file" id="arqBase" class="oculta" accept=".xlsx,.xlsm">
-  <div class="rodape">versão 0.76 · 10/12/2026</div>
+  <div class="rodape">versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1d RELATÓRIOS -->
 <section class="tela" id="t-relatorios">
   <div id="relBox"></div>
   <aside id="relLado" aria-label="Relatório da vistoria escolhida"></aside>
-  <div class="rodape">versão 0.76 · 10/12/2026</div>
+  <div class="rodape">versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T1e PARECER DO ESPECIALISTA -->
 <section class="tela" id="t-parecer">
   <div id="parecerBox"></div>
-  <div class="rodape">versão 0.76 · 10/12/2026</div>
+  <div class="rodape">versão 0.77 · 10/12/2026</div>
 </section>
 
 <!-- T2 LISTA DE PVs -->
@@ -825,7 +825,7 @@ body.mesa .busca .tecla,body.mesa .leitor-btn{display:none}.busca .tecla{height:
 <script>
 /* ===================== dados de exemplo (gerados pelo Conversor 2.8, CT Gamelinha 3) ===================== */
 const EXEMPLO={"versao":1,"geradoEm":"2026-09-12T17:59:44.394Z","conversor":"2.8","ct":{"nome":"CT_GAMELINHA_3","municipio":"São Paulo","uf":"SP","bairro":"Parque Savoy City","un":{"nome":"Leste","sigla":"OL"},"cc":"5932004100 - SÃO PAULO - LESTE - COLETA"},"resumo":{"pontos":30,"transicoes":9,"trechos":28,"extensao":1404.93},"pontos":[{"id":"PV_10","nome":"PV-10","tipo":"PV","lat":-23.557976,"lon":-46.487977,"transicao":false,"tipoTransicao":null,"chega":[],"sai":[{"para":"PV-11","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":60.98}],"prof":2.55,"cota":774.281,"ordem":1},{"id":"PV_11","nome":"PV-11","tipo":"PV","lat":-23.55806,"lon":-46.488567,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-10","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":60.98}],"sai":[{"para":"PV-9","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":6.68}],"prof":2.54,"cota":770.759,"ordem":2},{"id":"PV_9","nome":"PV-9","tipo":"PV","lat":-23.558018,"lon":-46.488614,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-11","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":6.68},{"de":"PV-14","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":33.87}],"sai":[{"para":"PV-8","dn":"DN600","mat":"CE","combo":"DN600 CE","len":101.93}],"prof":4.78,"cota":770.644,"ordem":3},{"id":"PV_8","nome":"PV-8","tipo":"PV","lat":-23.5571,"lon":-46.488684,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-9","dn":"DN600","mat":"CE","combo":"DN600 CE","len":101.93}],"sai":[{"para":"PV-7","dn":"DN600","mat":"CE","combo":"DN600 CE","len":39.28}],"prof":11.98,"cota":776.507,"ordem":4},{"id":"PV_7","nome":"PV-7","tipo":"PV","lat":-23.556747,"lon":-46.488708,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-8","dn":"DN600","mat":"CE","combo":"DN600 CE","len":39.28}],"sai":[{"para":"PV-6","dn":"DN600","mat":"CE","combo":"DN600 CE","len":70.29}],"prof":16.23,"cota":780.607,"ordem":5},{"id":"PV_6","nome":"PV-6","tipo":"PV","lat":-23.556601,"lon":-46.489378,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-7","dn":"DN600","mat":"CE","combo":"DN600 CE","len":70.29}],"sai":[{"para":"PV-5","dn":"DN600","mat":"CE","combo":"DN600 CE","len":75.88}],"prof":11.9,"cota":775.767,"ordem":6},{"id":"PV_5","nome":"PV-5","tipo":"PV","lat":-23.556264,"lon":-46.490025,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-6","dn":"DN600","mat":"CE","combo":"DN600 CE","len":75.88}],"sai":[],"prof":5.12,"cota":768.72,"ordem":7},{"id":"PV_13","nome":"PV-13","tipo":"PV","lat":-23.559173,"lon":-46.4887,"transicao":false,"tipoTransicao":null,"chega":[],"sai":[{"para":"PV-27","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":4.42}],"prof":3.1,"cota":772.423,"ordem":8},{"id":"PV_27","nome":"PV-27","tipo":"PV","lat":-23.559163,"lon":-46.488658,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-15","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":1.69},{"de":"PV-13","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":4.42}],"sai":[{"para":"PV-12","dn":"DN400","mat":"PEAD","combo":"DN400 PEAD","len":13.97}],"prof":3.3,"cota":772.297,"ordem":9},{"id":"PV_12","nome":"PV-12","tipo":"PV","lat":-23.559041,"lon":-46.488622,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-16","dn":"DN600","mat":"CE","combo":"DN600 CE","len":71.17},{"de":"PV-27","dn":"DN400","mat":"PEAD","combo":"DN400 PEAD","len":13.97}],"sai":[{"para":"PV-14","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":79.65}],"prof":3.82,"cota":772.12,"ordem":10},{"id":"PV_14","nome":"PV-14","tipo":"PV","lat":-23.558323,"lon":-46.488581,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-12","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":79.65}],"sai":[{"para":"PV-9","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":33.87}],"prof":2.1,"cota":769.421,"ordem":11},{"id":"PV_15","nome":"PV-15","tipo":"PV","lat":-23.559166,"lon":-46.488642,"transicao":false,"tipoTransicao":null,"chega":[],"sai":[{"para":"PV-27","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":1.69}],"prof":2.88,"cota":772.2,"ordem":12},{"id":"PV_25","nome":"PV-25","tipo":"PV","lat":-23.560736,"lon":-46.482953,"transicao":false,"tipoTransicao":null,"chega":[],"sai":[{"para":"PV-24","dn":"DN400","mat":"PVC","combo":"DN400 PVC","len":31.69}],"prof":1.1,"cota":777.397,"ordem":13},{"id":"PV_24","nome":"PV-24","tipo":"PV","lat":-23.560748,"lon":-46.483264,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-25","dn":"DN400","mat":"PVC","combo":"DN400 PVC","len":31.69}],"sai":[{"para":"PV-23","dn":"DN400","mat":"PVC","combo":"DN400 PVC","len":15.94}],"prof":0.96,"cota":776.336,"ordem":14},{"id":"PV_23","nome":"PV-23","tipo":"PV","lat":-23.560688,"lon":-46.483405,"transicao":true,"tipoTransicao":"material","chega":[{"de":"PV-24","dn":"DN400","mat":"PVC","combo":"DN400 PVC","len":15.94}],"sai":[{"para":"PV-22","dn":"DN400","mat":"PEAD","combo":"DN400 PEAD","len":75.61}],"prof":2.35,"cota":775.99,"ordem":15},{"id":"PV_22","nome":"PV-22","tipo":"PV","lat":-23.560467,"lon":-46.484106,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-23","dn":"DN400","mat":"PEAD","combo":"DN400 PEAD","len":75.61}],"sai":[{"para":"PV-21","dn":"DN400","mat":"PEAD","combo":"DN400 PEAD","len":86.29}],"prof":3.01,"cota":775.381,"ordem":16},{"id":"PV_21","nome":"PV-21","tipo":"PV","lat":-23.560218,"lon":-46.484907,"transicao":true,"tipoTransicao":"diâmetro","chega":[{"de":"PV-22","dn":"DN400","mat":"PEAD","combo":"DN400 PEAD","len":86.29}],"sai":[{"para":"PV-20","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":53.98}],"prof":4.18,"cota":775.28,"ordem":17},{"id":"PV_20","nome":"PV-20","tipo":"PV","lat":-23.560061,"lon":-46.485408,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-21","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":53.98}],"sai":[{"para":"PV-19","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":73.06}],"prof":3.91,"cota":774.639,"ordem":18},{"id":"PV_19","nome":"PV-19","tipo":"PV","lat":-23.55987,"lon":-46.486093,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-20","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":73.06},{"de":"PV-35","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":2.27}],"sai":[{"para":"PV-18","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":67.5}],"prof":3.58,"cota":773.874,"ordem":19},{"id":"PV_18","nome":"PV-18","tipo":"PV","lat":-23.559655,"lon":-46.486712,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-19","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":67.5}],"sai":[{"para":"PV-17","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":65.4}],"prof":3.48,"cota":773.234,"ordem":20},{"id":"PV_17","nome":"PV-17","tipo":"PV","lat":-23.559469,"lon":-46.487319,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-18","dn":"DN630","mat":"PEAD","combo":"DN630 PEAD","len":65.4}],"sai":[{"para":"PV-16","dn":"DN600","mat":"CE","combo":"DN600 CE","len":70.05}],"prof":4.01,"cota":772.803,"ordem":21},{"id":"PV_16","nome":"PV-16","tipo":"PV","lat":-23.559272,"lon":-46.487972,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-17","dn":"DN600","mat":"CE","combo":"DN600 CE","len":70.05}],"sai":[{"para":"PV-12","dn":"DN600","mat":"CE","combo":"DN600 CE","len":71.17}],"prof":3.56,"cota":772.073,"ordem":22},{"id":"PV_34","nome":"PV-34","tipo":"PV","lat":-23.560029,"lon":-46.479167,"transicao":false,"tipoTransicao":null,"chega":[],"sai":[{"para":"PV-26","dn":"DN200","mat":"PVC","combo":"DN200 PVC","len":4.52}],"prof":0.94,"cota":789.919,"ordem":23},{"id":"PV_26","nome":"PV-26","tipo":"PV","lat":-23.559996,"lon":-46.479194,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-34","dn":"DN200","mat":"PVC","combo":"DN200 PVC","len":4.52}],"sai":[{"para":"PV-33","dn":"DN200","mat":"PVC","combo":"DN200 PVC","len":27.68}],"prof":1.14,"cota":789.815,"ordem":24},{"id":"PV_33","nome":"PV-33","tipo":"PV","lat":-23.559795,"lon":-46.479034,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-26","dn":"DN200","mat":"PVC","combo":"DN200 PVC","len":27.68}],"sai":[{"para":"PV-32","dn":"DN315","mat":"PEAD","combo":"DN315 PEAD","len":75.77}],"prof":3.65,"cota":791.416,"ordem":25},{"id":"PV_32","nome":"PV-32","tipo":"PV","lat":-23.559128,"lon":-46.47887,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-33","dn":"DN315","mat":"PEAD","combo":"DN315 PEAD","len":75.77}],"sai":[{"para":"PV-31","dn":"DN315","mat":"PEAD","combo":"DN315 PEAD","len":92.76}],"prof":5.34,"cota":792.302,"ordem":26},{"id":"PV_31","nome":"PV-31","tipo":"PV","lat":-23.559398,"lon":-46.47973,"transicao":true,"tipoTransicao":"diâmetro e material","chega":[{"de":"PV-32","dn":"DN315","mat":"PEAD","combo":"DN315 PEAD","len":92.76}],"sai":[{"para":"PV-29","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":98.66}],"prof":2.77,"cota":789.165,"ordem":27},{"id":"PV_29","nome":"PV-29","tipo":"PV","lat":-23.559694,"lon":-46.480642,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-31","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":98.66}],"sai":[{"para":"PV-28","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":3.94}],"prof":1.45,"cota":786.119,"ordem":28},{"id":"PV_28","nome":"PV-28","tipo":"PV","lat":-23.559727,"lon":-46.480654,"transicao":false,"tipoTransicao":null,"chega":[{"de":"PV-29","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":3.94}],"sai":[],"prof":1.44,"cota":785.784,"ordem":29},{"id":"PV_35","nome":"PV-35","tipo":"PV","lat":-23.559873,"lon":-46.486071,"transicao":false,"tipoTransicao":null,"chega":[],"sai":[{"para":"PV-19","dn":"DN300","mat":"PVC","combo":"DN300 PVC","len":2.27}],"prof":1.72,"cota":773.867,"ordem":30}],"trechos":[{"de":"PV-7","para":"PV-6","combo":"DN600 CE","cor":"#008300","len":70.29,"latlngs":[[-23.556747,-46.488708],[-23.556601,-46.489378]]},{"de":"PV-6","para":"PV-5","combo":"DN600 CE","cor":"#008300","len":75.88,"latlngs":[[-23.556601,-46.489378],[-23.556264,-46.490025]]},{"de":"PV-9","para":"PV-8","combo":"DN600 CE","cor":"#008300","len":101.93,"latlngs":[[-23.558018,-46.488614],[-23.5571,-46.488684]]},{"de":"PV-8","para":"PV-7","combo":"DN600 CE","cor":"#008300","len":39.28,"latlngs":[[-23.5571,-46.488684],[-23.556747,-46.488708]]},{"de":"PV-10","para":"PV-11","combo":"DN300 PVC","cor":"#eb6834","len":60.98,"latlngs":[[-23.557976,-46.487977],[-23.55806,-46.488567]]},{"de":"PV-11","para":"PV-9","combo":"DN300 PVC","cor":"#eb6834","len":6.68,"latlngs":[[-23.55806,-46.488567],[-23.558018,-46.488614]]},{"de":"PV-12","para":"PV-14","combo":"DN630 PEAD","cor":"#4a3aa7","len":79.65,"latlngs":[[-23.559041,-46.488622],[-23.558323,-46.488581]]},{"de":"PV-14","para":"PV-9","combo":"DN630 PEAD","cor":"#4a3aa7","len":33.87,"latlngs":[[-23.558323,-46.488581],[-23.558018,-46.488614]]},{"de":"PV-17","para":"PV-16","combo":"DN600 CE","cor":"#008300","len":70.05,"latlngs":[[-23.559469,-46.487319],[-23.559272,-46.487972]]},{"de":"PV-16","para":"PV-12","combo":"DN600 CE","cor":"#008300","len":71.17,"latlngs":[[-23.559272,-46.487972],[-23.559041,-46.488622]]},{"de":"PV-19","para":"PV-18","combo":"DN630 PEAD","cor":"#4a3aa7","len":67.5,"latlngs":[[-23.55987,-46.486093],[-23.559655,-46.486712]]},{"de":"PV-18","para":"PV-17","combo":"DN630 PEAD","cor":"#4a3aa7","len":65.4,"latlngs":[[-23.559655,-46.486712],[-23.559469,-46.487319]]},{"de":"PV-21","para":"PV-20","combo":"DN630 PEAD","cor":"#4a3aa7","len":53.98,"latlngs":[[-23.560218,-46.484907],[-23.560061,-46.485408]]},{"de":"PV-20","para":"PV-19","combo":"DN630 PEAD","cor":"#4a3aa7","len":73.06,"latlngs":[[-23.560061,-46.485408],[-23.55987,-46.486093]]},{"de":"PV-23","para":"PV-22","combo":"DN400 PEAD","cor":"#eda100","len":75.61,"latlngs":[[-23.560688,-46.483405],[-23.560467,-46.484106]]},{"de":"PV-22","para":"PV-21","combo":"DN400 PEAD","cor":"#eda100","len":86.29,"latlngs":[[-23.560467,-46.484106],[-23.560218,-46.484907]]},{"de":"PV-15","para":"PV-27","combo":"DN300 PVC","cor":"#eb6834","len":1.69,"latlngs":[[-23.559166,-46.488642],[-23.559163,-46.488658]]},{"de":"PV-13","para":"PV-27","combo":"DN300 PVC","cor":"#eb6834","len":4.42,"latlngs":[[-23.559173,-46.4887],[-23.559163,-46.488658]]},{"de":"PV-27","para":"PV-12","combo":"DN400 PEAD","cor":"#eda100","len":13.97,"latlngs":[[-23.559163,-46.488658],[-23.559041,-46.488622]]},{"de":"PV-25","para":"PV-24","combo":"DN400 PVC","cor":"#e87ba4","len":31.69,"latlngs":[[-23.560736,-46.482953],[-23.560748,-46.483264]]},{"de":"PV-24","para":"PV-23","combo":"DN400 PVC","cor":"#e87ba4","len":15.94,"latlngs":[[-23.560748,-46.483264],[-23.560688,-46.483405]]},{"de":"PV-31","para":"PV-29","combo":"DN300 PVC","cor":"#eb6834","len":98.66,"latlngs":[[-23.559398,-46.47973],[-23.559694,-46.480642]]},{"de":"PV-29","para":"PV-28","combo":"DN300 PVC","cor":"#eb6834","len":3.94,"latlngs":[[-23.559694,-46.480642],[-23.559727,-46.480654]]},{"de":"PV-33","para":"PV-32","combo":"DN315 PEAD","cor":"#1baf7a","len":75.77,"latlngs":[[-23.559795,-46.479034],[-23.559128,-46.47887]]},{"de":"PV-32","para":"PV-31","combo":"DN315 PEAD","cor":"#1baf7a","len":92.76,"latlngs":[[-23.559128,-46.47887],[-23.559398,-46.47973]]},{"de":"PV-34","para":"PV-26","combo":"DN200 PVC","cor":"#2a78d6","len":4.52,"latlngs":[[-23.560029,-46.479167],[-23.559996,-46.479194]]},{"de":"PV-26","para":"PV-33","combo":"DN200 PVC","cor":"#2a78d6","len":27.68,"latlngs":[[-23.559996,-46.479194],[-23.559795,-46.479034]]},{"de":"PV-35","para":"PV-19","combo":"DN300 PVC","cor":"#eb6834","len":2.27,"latlngs":[[-23.559873,-46.486071],[-23.55987,-46.486093]]}]};
-const VERSAO='0.76';
+const VERSAO='0.77';
 const ESQUEMA=1;
 const NAO_VERIF={cat:'nao-verificado',t:'Não foi possível verificar',chips:['Muito profundo','Veículo sobre o PV','Tampa travada','Trânsito','PV não localizado','Área ou situação de risco','Outro impedimento']};
 const PERGUNTAS=[
@@ -1552,10 +1552,11 @@ async function lerTudo(caminho){ const out=[]; for(let off=0;;off+=1000){ const 
 const PG_COLS={codigo:'PLANTA GLOBAL',nome:'DENOMINACAO',area:'AREA DA PLANTA GLOBAL',umb:'UMB',rua:'RUA',complemento:'INFORMACOES ADICIONAIS DO ENDERECO',numero:'N',bairro:'BAIRRO',cidade:'CIDADE',uf:'REGIAO',cep:'CODIGO POSTAL',utm_n:'UTM N',utm_e:'UTM E',fap:'NR ATUAL NO SISTEMA FAP',ibge:'CODIGO DO IBGE'};
 async function previaPlantas(pl,arquivo){
   let L=null,h=-1;
-  for(const a of pl.abas){ const ls=await pl.ler(a.nome); if(!ls)continue; for(let i=0;i<Math.min(ls.length,20);i++){ const r=(ls[i]||[]).map(normTxt); if(r.includes('PLANTA GLOBAL')&&r.includes('DENOMINACAO')){ L=ls; h=i; break; } } if(L)break; }
+  for(const a of pl.abas){ const ls=await pl.ler(a.nome); if(!ls)continue; for(let i=0;i<Math.min(ls.length,20);i++){ const r=(ls[i]||[]).map(normTxt); if(r.includes('PLANTA GLOBAL')&&r.includes('DENOMINACAO')&&!r.includes('LOCALIZACAO')){ L=ls; h=i; break; } } if(L)break; }
   if(!L)return null;
   const cab=(L[h]||[]).map(normTxt); const ix={}; for(const k in PG_COLS)ix[k]=cab.indexOf(PG_COLS[k]);
   let versao=''; for(let i=0;i<h;i++){ const r=L[i]||[]; if(normTxt(r[0])==='DATUM')versao=String(r[1]==null?'':r[1]).trim().replace(/\./g,'/'); }
+  if(!versao)versao=dataDoArquivo(arquivo); // v0.77
   const vistos=new Set(), rows=[]; let rep=0, semCod=0;
   for(let i=h+1;i<L.length;i++){
     const r=L[i]; if(!r)continue; const g=k=>ix[k]>=0?r[ix[k]]:null;
@@ -1632,6 +1633,25 @@ async function previaMcpr(pl,arquivo){
   return {tipo:'mcpr',arquivo,versao,rows:uars,enviar:[...novas,...alteradas],saem,codigos,resumo:{uars:uars.length,ups:[...ups].sort((a,b)=>a[0].localeCompare(b[0])),tabelas:tabs.size,codigos:codigos.length,semTabela},dif:{novas:novas.length,alteradas:alteradas.length,saem:saem.length,iguais:uars.length-novas.length-alteradas.length},obs};
 }
 async function carregarBasesInfo(){ const um=b=>sb('/rest/v1/bases_versao?base=eq.'+b+'&select=id,base,versao,arquivo,linhas,resumo,importado_por,importado_em&order=id.desc&limit=1').then(r=>(r&&r[0])||null); const [plantas,mcpr,localizacoes]=await Promise.all([um('plantas'),um('mcpr'),um('localizacoes')]); return {plantas,mcpr,localizacoes}; }
+function dataDoArquivo(nome){ const m=String(nome||'').match(/(\d{2})[-_.](\d{2})[-_.](\d{4})/); return m?m[1]+'/'+m[2]+'/'+m[3]:''; } // v0.77
+async function previaLocSap(pl,arquivo){ // v0.77: planilha de Localizações exportada do SAP (Localização, Planta Global, Denominação...)
+  let L=null,h=-1;
+  for(const a of pl.abas){ const ls=await pl.ler(a.nome); if(!ls)continue; for(let i=0;i<Math.min(ls.length,20);i++){ const r=(ls[i]||[]).map(normTxt); if(r.includes('LOCALIZACAO')&&r.includes('PLANTA GLOBAL')&&r.includes('DENOMINACAO')){ L=ls; h=i; break; } } if(L)break; }
+  if(!L)return null;
+  const cab=(L[h]||[]).map(normTxt), iC=cab.indexOf('LOCALIZACAO'), iP=cab.indexOf('PLANTA GLOBAL'), iN=cab.indexOf('DENOMINACAO');
+  const cod6=v=>String(typeof v==='number'?Math.round(v):v).trim().padStart(6,'0');
+  const rows=[], vistos=new Set(), plantas=new Set(); let rep=0, semCod=0;
+  for(let i=h+1;i<L.length;i++){ const r=L[i]; if(!r)continue; const c=r[iC];
+    if(c==null||String(c).trim()===''){ if(r.some(v=>v!=null&&v!==''))semCod++; continue; }
+    const cod=cod6(c); if(vistos.has(cod)){ rep++; continue; } vistos.add(cod);
+    const pg=r[iP]==null||String(r[iP]).trim()===''?'':cod6(r[iP]); if(pg)plantas.add(pg);
+    rows.push({codigo:cod,nome:String(r[iN]==null?'':r[iN]).replace(/\s+/g,' ').trim(),planta:pg}); }
+  if(!rows.length)return null;
+  const atual=new Map(); try{ for(const x of await lerTudo('/rest/v1/localizacoes?select=codigo,nome,planta&na_base=is.true&order=codigo'))atual.set(x.codigo,x); }catch(e){}
+  const novas=rows.filter(x=>!atual.has(x.codigo)), alteradas=rows.filter(x=>{ const a=atual.get(x.codigo); return a&&(String(a.nome||'').replace(/\s+/g,' ').trim()!==x.nome||a.planta!==x.planta); }); const saem=[...atual.keys()].filter(c=>!vistos.has(c));
+  const obs=[]; if(rep)obs.push(rep+' código'+(rep>1?'s':'')+' de localização repetido'+(rep>1?'s':'')+' no arquivo: ficou a primeira linha de cada.'); if(semCod)obs.push(semCod+' linha'+(semCod>1?'s':'')+' sem código de localização, deixada'+(semCod>1?'s':'')+' de fora.');
+  return {tipo:'localizacoes',arquivo,versao:dataDoArquivo(arquivo)||'planilha do SAP',rows,enviar:[...novas,...alteradas],saem,resumo:{total:rows.length,plantas:plantas.size},dif:{novas:novas.length,alteradas:alteradas.length,saem:saem.length,iguais:rows.length-novas.length-alteradas.length},obs};
+}
 async function previaLocalizacoes(pl,arquivo){ // aba Aux_Planta_Local do modelo S4: cada linha é uma planta seguida das suas localizações ("019806 - ADENSADOR...")
   const ab=pl.abas.find(a=>/PLANTA.?LOCAL/.test(String(a.nome).toUpperCase())); if(!ab)return null; const L=await pl.ler(ab.nome); if(!L)return null;
   const rows=[], vistos=new Set(); let plantas=0;
@@ -1645,13 +1665,13 @@ async function previaLocalizacoes(pl,arquivo){ // aba Aux_Planta_Local do modelo
 }
 async function basesArquivo(f){
   if(!f)return; if(!souCoordenador()){ toast('Só o coordenador atualiza as bases.'); return; }
-  if(!/\.(xlsx|xlsm)$/i.test(f.name)){ await modal({titulo:'Arquivo não reconhecido',texto:'As bases entram por planilha do Excel (.xlsx ou .xlsm): a Tabela Mestre de Plantas Globais, a Ficha Técnica com a aba MCPR ou o modelo da Ficha Técnica S4 (aba Aux_Planta_Local, das Localizações).',ok:'Entendi',soOk:true}); return; }
+  if(!/\.(xlsx|xlsm)$/i.test(f.name)){ await modal({titulo:'Arquivo não reconhecido',texto:'As bases entram por planilha do Excel (.xlsx ou .xlsm): a Tabela Mestre de Plantas Globais, a Ficha Técnica com a aba MCPR ou as Localizações (planilha do SAP ou o modelo S4 com a aba Aux_Planta_Local).',ok:'Entendi',soOk:true}); return; }
   basesPrevia={lendo:true,arquivo:f.name}; desenharPrevia();
   try{
     const pl=await lerPlanilha(f);
     const temLoc=pl.abas.some(a=>/PLANTA.?LOCAL/.test(String(a.nome).toUpperCase()));
-    const pv=pl.abas.some(a=>normTxt(a.nome)==='MCPR')?await previaMcpr(pl,f.name):(temLoc?await previaLocalizacoes(pl,f.name):await previaPlantas(pl,f.name));
-    if(!pv){ basesPrevia=null; desenharPrevia(); await modal({titulo:'Planilha não reconhecida',texto:'Não achei nesta planilha a Tabela Mestre de Plantas Globais (colunas "Planta Global" e "Denominação"), a aba MCPR da Ficha Técnica nem a aba Aux_Planta_Local do modelo S4.',ok:'Entendi',soOk:true}); return; }
+    const pv=pl.abas.some(a=>normTxt(a.nome)==='MCPR')?await previaMcpr(pl,f.name):(temLoc?await previaLocalizacoes(pl,f.name):((await previaLocSap(pl,f.name))||await previaPlantas(pl,f.name))); // v0.77
+    if(!pv){ basesPrevia=null; desenharPrevia(); await modal({titulo:'Planilha não reconhecida',texto:'Não achei nesta planilha a Tabela Mestre de Plantas Globais (colunas "Planta Global" e "Denominação"), a aba MCPR da Ficha Técnica nem as Localizações (planilha do SAP com "Localização" e "Planta Global", ou a aba Aux_Planta_Local do modelo S4).',ok:'Entendi',soOk:true}); return; }
     basesPrevia=pv; desenharPrevia();
   }catch(e){ basesPrevia=null; desenharPrevia(); await modal({titulo:'Não deu para ler a planilha',texto:String(e&&e.message||e),ok:'Entendi',soOk:true}); }
 }
@@ -1689,7 +1709,7 @@ function cardBase(tipo){
   const tit={plantas:'Plantas Globais',mcpr:'Catálogo MCPR',localizacoes:'Localizações'}[tipo];
   const sub={plantas:'Tabela Mestre de Plantas Globais do SAP: onde fica cada planta.',mcpr:'UPs, UARs, atributos e as tabelas de códigos dos atributos.',localizacoes:'Localizações do SAP dentro de cada planta: dá nome à localidade do Anexo 2.'}[tipo];
   let corpo;
-  if(!i)corpo='<div class="sub">'+(tipo==='mcpr'?'Ainda não carregado. ':'Ainda não carregada. ')+(coord?({plantas:'Use a planilha PG_LOC exportada do SAP.',mcpr:'Use a Ficha Técnica (.xlsm) que traz a aba MCPR.',localizacoes:'Use o modelo da Ficha Técnica S4 (.xlsm), que traz a aba Aux_Planta_Local.'}[tipo]):'O coordenador carrega esta base.')+'</div>';
+  if(!i)corpo='<div class="sub">'+(tipo==='mcpr'?'Ainda não carregado. ':'Ainda não carregada. ')+(coord?({plantas:'Use a planilha PG_LOC exportada do SAP.',mcpr:'Use a Ficha Técnica (.xlsm) que traz a aba MCPR.',localizacoes:'Use a planilha de Localizações exportada do SAP ou o modelo da Ficha Técnica S4 (aba Aux_Planta_Local).'}[tipo]):'O coordenador carrega esta base.')+'</div>';
   else if(tipo==='localizacoes')corpo='<div class="grande">'+n(r.total)+'<small>localizações</small></div><div class="nums"><span>em <b>'+n(r.plantas)+'</b> plantas</span></div>';
   else if(tipo==='plantas')corpo='<div class="grande">'+n(r.total)+'<small>plantas</small></div><div class="nums"><span><b>'+n(r.ok)+'</b> com coordenada</span><span><b>'+n(r.conferir)+'</b> coordenada a conferir</span><span><b>'+n(r.sem)+'</b> sem coordenada</span><span><b>'+n(r.desativadas)+'</b> desativadas</span></div>';
   else corpo='<div class="grande">'+n(r.uars)+'<small>UARs em '+n((r.ups||[]).length)+' UPs</small></div><div class="nums"><span><b>'+n(r.tabelas)+'</b> tabelas de códigos</span><span><b>'+n(r.codigos)+'</b> códigos</span>'+(r.semTabela?'<span><b>'+n(r.semTabela)+'</b> atributos sem tabela identificada</span>':'')+'</div>';
@@ -2125,6 +2145,7 @@ async function reconferirPlanta(){ // a carga foi feita sem sinal: confere a pla
   const v=V; if(!v||v.encerradaEm||!(sessao&&sessao.perfil&&navigator.onLine)||reconfTentou[v.id])return; reconfTentou[v.id]=1; // encerrada não muda
   const pr=(await sb('/rest/v1/plantas?codigo=eq.'+encodeURIComponent(v.planta.codigo)+'&select=codigo,nome,cidade,uf,bairro,rua,numero,cep,lat,lon,coord,desativada'))[0];
   if(!V||V.id!==v.id)return;
+  if(!pr&&v.planta.naBase===false)return; // v0.77: continua fora da base, nada muda
   if(pr){ const nomeAnt='Planta '+v.planta.codigo; V.planta={codigo:pr.codigo,nome:pr.nome,cidade:pr.cidade||'',uf:pr.uf||'',bairro:pr.bairro||'',rua:pr.rua||'',numero:pr.numero||'',cep:pr.cep||'',lat:pr.lat,lon:pr.lon,coord:pr.coord,desativada:!!pr.desativada,naBase:true};
     if(V.ct&&V.ct.nome===nomeAnt){ V.ct.nome=pr.nome; V.ct.municipio=pr.cidade||''; V.ct.uf=pr.uf||''; if(String(V.rotulo||'').startsWith(nomeAnt))V.rotulo=pr.nome+String(V.rotulo).slice(nomeAnt.length); } }
   else V.planta.naBase=false;
@@ -2143,9 +2164,11 @@ async function buscarLocalizacoes(cods){ const m=new Map(); const l=[...new Set(
 let locTentou={};
 async function reconferirLocalidades(){ // vistoria carregada antes da v0.64: busca os nomes uma vez, com sinal
   const v=V; if(!v||!(sessao&&sessao.perfil&&navigator.onLine)||locTentou[v.id])return; locTentou[v.id]=1;
-  const falta=(v.localidades||[]).filter(c=>!(v.localNomes&&Object.prototype.hasOwnProperty.call(v.localNomes,c))); if(!falta.length)return;
+  const jaNula=c=>!!(v.localNomes&&Object.prototype.hasOwnProperty.call(v.localNomes,c)&&v.localNomes[c]===null); // v0.77: não estava na base na carga
+  let falta=(v.localidades||[]).filter(c=>!(v.localNomes&&Object.prototype.hasOwnProperty.call(v.localNomes,c))||jaNula(c)); if(!falta.length)return;
   const base=await sb('/rest/v1/bases_versao?base=eq.localizacoes&select=id&limit=1'); if(!base||!base.length)return; // base ainda não carregada: tenta noutra abertura
   const m=await buscarLocalizacoes(falta); if(!V||V.id!==v.id)return;
+  falta=falta.filter(c=>!(jaNula(c)&&!m.get(codLoc(c)))); if(!falta.length)return; // v0.77: continua fora da base, nada muda
   if(V.encerradaEm){ const o=locSessao[V.id]={}; for(const c of falta){ const r=m.get(codLoc(c)); o[c]=r?{nome:r.nome,planta:r.planta}:null; } if(telaAtual==='pvs')renderPvs(); return; }
   V.localNomes=V.localNomes||{}; for(const c of falta){ const r=m.get(codLoc(c)); V.localNomes[c]=r?{nome:r.nome,planta:r.planta}:null; }
   const obs=obsLocalizacoes(falta,m,(V.planta&&V.planta.codigo)||''); const cargaDe=c=>{ const a=V.pontos.find(x=>x.localidade===c&&!x.extra); return a&&Number(a.anexo)>1?Number(a.anexo):undefined; };
@@ -2181,8 +2204,8 @@ function renderAtivos(){
     +(locsDistintas.length>1?'<label class="ativos-loc">Localidade <select onchange="setFiltroAtivos(\'localidade\',this.value)"><option value="">Todas</option>'+locsDistintas.map(l=>'<option value="'+esc(l)+'"'+(V.ui.localidade===l?' selected':'')+'>'+esc(rotLocal(V,l))+'</option>').join('')+'</select></label>':'')
     +'<div class="busca"><span style="display:flex;color:var(--sutil)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg></span><input type="search" id="buscaAtivos" placeholder="Nº ou descrição" autocomplete="off" inputmode="'+(V.ui.teclado==='num'?'numeric':'search')+'" value="'+esc(V.ui.busca||'')+'" oninput="setFiltroAtivos(\'busca\',this.value)">'+(navigator.mediaDevices?'<button class="tecla tecla-cod" onclick="lerNaLista()" aria-label="Ler a plaqueta com a câmera" title="Ler a plaqueta com a câmera">'+ICO_COD+'Ler</button>':'')+'<span class="tecl-seg" role="group" aria-label="Teclado da busca"><button class="tecla'+(V.ui.teclado==='num'?'':' on')+'" id="tecLetras" aria-pressed="'+(V.ui.teclado==='num'?'false':'true')+'" onclick="setTeclado(false)">abc</button><button class="tecla'+(V.ui.teclado==='num'?' on':'')+'" id="tecNum" aria-pressed="'+(V.ui.teclado==='num'?'true':'false')+'" onclick="setTeclado(true)">123</button></span></div>'
     +'<div id="listaAtivos"></div>'+(bloqueada()?'':'<button class="btn texto" onclick="abrirExtra()">+ Registrar ativo fora do Anexo 2</button>');
-  if(pl.naBase===null&&pl.codigo)reconferirPlanta().catch(()=>{});
-  if((V.localidades||[]).some(c=>!(V.localNomes&&Object.prototype.hasOwnProperty.call(V.localNomes,c))))reconferirLocalidades().catch(()=>{});
+  if((pl.naBase===null||pl.naBase===false)&&pl.codigo)reconferirPlanta().catch(()=>{}); // v0.77: planta fora da base pode ter entrado
+  if((V.localidades||[]).some(c=>!(V.localNomes&&Object.prototype.hasOwnProperty.call(V.localNomes,c))||V.localNomes[c]===null))reconferirLocalidades().catch(()=>{}); // v0.77
   catalogo().catch(()=>{}); if(!leitorBuscado&&!temDetectorNativo()&&navigator.onLine&&!window.ZXing){ leitorBuscado=true; fetch('leitor.js').catch(()=>{ leitorBuscado=false; }); } // guarda o leitor para o campo sem sinal
   desenharListaAtivos();
 }
